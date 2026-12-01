@@ -43,7 +43,7 @@ export function MagicCreation({ headingRef, onBack }: { headingRef: Ref<HTMLHead
           <p>Montei as páginas com componentes React e TypeScript. A navegação pelo trecho da URL depois do # permite abrir cada capítulo diretamente e usar o histórico do navegador.</p>
           <p>Usei CSS, SVG e Motion para dar forma à biblioteca, aos símbolos e às transições. Em protótipos separados, explorei geometria, luz e movimento com Three.js e React Three Fiber.</p>
           <button type="button" className="magic-creation-back" onClick={onBack}>
-            <ArrowLeft size={17} aria-hidden="true" /> Voltar aos signos
+            <ArrowLeft size={17} aria-hidden="true" /> Voltar ao grimório
           </button>
         </section>
       </article>
