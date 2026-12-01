@@ -2,6 +2,7 @@ import { X } from 'lucide-react'
 import { useReducedMotion } from 'motion/react'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import openBook from './grimorio-aberto.png'
+import { DreamAlchemy } from './DreamAlchemy'
 import { MagicCreation } from './MagicCreation'
 import './secret-grimoire.css'
 
@@ -11,14 +12,16 @@ export function SecretGrimoire({ onClose }: { onClose: () => void }) {
   const reveal = useRef<HTMLButtonElement>(null)
   const creationHeading = useRef<HTMLHeadingElement>(null)
   const returningToGrimoire = useRef(false)
+  const dreamsHeading = useRef<HTMLHeadingElement>(null)
   const reducedMotion = useReducedMotion()
   const [closing, setClosing] = useState(false)
   const [loaded, setLoaded] = useState(false)
   const [magicRevealed, setMagicRevealed] = useState(false)
+  const [dreamsOpen, setDreamsOpen] = useState(false)
 
   function requestClose() {
     if (closing) return
-    if (reducedMotion || !loaded || magicRevealed) dialog.current?.close()
+    if (reducedMotion || !loaded || magicRevealed || dreamsOpen) dialog.current?.close()
     else setClosing(true)
   }
 
@@ -36,6 +39,10 @@ export function SecretGrimoire({ onClose }: { onClose: () => void }) {
     }
   }, [magicRevealed])
 
+  useLayoutEffect(() => {
+    if (dreamsOpen) dreamsHeading.current?.focus({ preventScroll: true })
+  }, [dreamsOpen])
+
   useEffect(() => {
     if (closing && reducedMotion) dialog.current?.close()
   }, [closing, reducedMotion])
@@ -47,7 +54,8 @@ export function SecretGrimoire({ onClose }: { onClose: () => void }) {
         event.preventDefault()
         requestClose()
       }}>
-      <div className="secret-stage" data-loaded={loaded} hidden={magicRevealed}
+      {dreamsOpen && <DreamAlchemy headingRef={dreamsHeading} />}
+      <div className="secret-stage" data-loaded={loaded} hidden={magicRevealed || dreamsOpen}
         onAnimationEnd={(event) => {
           if (event.target === event.currentTarget && event.animationName === 'secret-retreat') dialog.current?.close()
         }}>
@@ -55,10 +63,16 @@ export function SecretGrimoire({ onClose }: { onClose: () => void }) {
           alt="Grimório aberto com ornamentação dourada."
           onLoad={() => setLoaded(true)} />
         {loaded && (
-          <button ref={reveal} type="button" className="secret-reveal-magic"
-            disabled={closing} onClick={() => setMagicRevealed(true)}>
-            REVELAR MAGIA
-          </button>
+          <>
+            <button type="button" className="secret-dreams" disabled={closing}
+              onClick={() => setDreamsOpen(true)}>
+              A Alquimia dos Sonhos
+            </button>
+            <button ref={reveal} type="button" className="secret-reveal-magic"
+              disabled={closing} onClick={() => setMagicRevealed(true)}>
+              REVELAR MAGIA
+            </button>
+          </>
         )}
       </div>
       {magicRevealed && (

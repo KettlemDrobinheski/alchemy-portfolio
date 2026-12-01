@@ -1,0 +1,153 @@
+.secret-dreams {
+  position: absolute;
+  inset: 32% 55% 37% 28%;
+  display: grid;
+  place-content: center;
+  padding: .35em;
+  border: 1px solid #7b3e21;
+  border-radius: .4rem;
+  background: #3d1b3b;
+  color: #fff0c8;
+  box-shadow: inset 0 0 0 2px #b17d4d, 0 .2rem .75rem #50223e77;
+  font: 700 clamp(.8rem, 1.7cqw, 1.75rem)/1.2 var(--display);
+  cursor: pointer;
+  transition: box-shadow .2s ease;
+}
+
+.secret-dreams:is(:hover, :focus-visible) {
+  box-shadow: inset 0 0 0 2px #e6bd74, 0 0 1rem #7c2355;
+}
+
+.dream-alchemy {
+  position: relative;
+  isolation: isolate;
+  grid-area: 1 / 1;
+  align-self: stretch;
+  justify-self: stretch;
+  overflow: auto;
+  overscroll-behavior: contain;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  padding: max(4.25rem, env(safe-area-inset-top)) clamp(.8rem, 5vw, 3rem) 2.5rem;
+  background: #0d1020;
+}
+
+.dream-alchemy__atmosphere {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 52% 26%, #4e265466, transparent 67%),
+    radial-gradient(ellipse at 14% 78%, #34215466, transparent 54%),
+    linear-gradient(145deg, #131629, #190e24 68%, #101225);
+  pointer-events: none;
+}
+
+.dream-alchemy__atmosphere span {
+  position: absolute;
+  width: 3px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ebc47a;
+  box-shadow: 0 0 6px currentColor;
+  color: #b98c52;
+  opacity: .5;
+}
+
+.dream-alchemy__atmosphere span:nth-child(2n) {
+  background: #cda8f4;
+  color: #ad77dc;
+}
+
+.dream-alchemy__scroll {
+  position: relative;
+  align-self: center;
+  width: min(100%, 35rem);
+  padding: clamp(1.5rem, 5vw, 3.5rem) clamp(1.1rem, 6vw, 4rem);
+  border: 2px solid #a9743f;
+  border-radius: .55rem .45rem .65rem .4rem;
+  box-shadow: inset 0 0 3rem #995e2759, 0 1rem 2.7rem #06040cbb, 0 0 2rem #bb836c40;
+  color: #422a22;
+  background:
+    repeating-linear-gradient(126deg, #714a2f08 0 1px, transparent 1px 5px),
+    radial-gradient(ellipse at 50% 32%, #fff4d9, #f0d8ad 78%, #e3be88);
+  font: 400 clamp(1.05rem, 2vw, 1.22rem)/1.55 var(--serif);
+}
+
+.dream-alchemy__scroll::before {
+  position: absolute;
+  inset: .4rem;
+  border: 1px solid #a87546;
+  border-radius: inherit;
+  pointer-events: none;
+  content: '';
+}
+
+.dream-alchemy__scroll h2 {
+  margin: 0 0 .9rem;
+  color: #452335;
+  font: 700 clamp(1.65rem, 5vw, 2.55rem)/1.15 var(--display);
+  text-align: center;
+  text-shadow: 0 0 .65rem #b77b3b70;
+}
+
+.dream-alchemy__scroll h2:focus { outline: none; }
+
+.dream-alchemy__opening,
+.dream-alchemy__ending {
+  color: #693b36;
+  text-align: center;
+  font-style: italic;
+}
+
+.dream-alchemy__text {
+  margin-block: 1.15rem;
+  padding-block: .75rem;
+  border-block: 1px solid #ad794d;
+}
+
+.dream-alchemy__text p { margin: 0; }
+.dream-alchemy__text p + p { margin-top: .65rem; }
+
+.dream-alchemy__continue {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  margin: 1.4rem auto 0;
+  padding: .5rem .8rem;
+  border: 1px solid #9f6837;
+  border-radius: .35rem;
+  background: #3e2340;
+  color: #ffe9b8;
+  font: 700 .9rem/1.25 var(--display);
+  text-decoration: none;
+  transition: background-color .2s ease, box-shadow .2s ease;
+}
+
+.dream-alchemy__continue:is(:hover, :focus-visible) {
+  background: #5a3257;
+  box-shadow: 0 0 .7rem #a35d4480;
+}
+
+.dream-alchemy__continue:focus-visible {
+  outline: 2px solid #513333;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dream-alchemy__atmosphere { animation: dream-atmosphere-in .95s ease-out both; }
+  .dream-alchemy__atmosphere span { animation: dream-mote 12s ease-in-out infinite alternate; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .secret-dreams,
+  .dream-alchemy__continue { transition: none; }
+}
+
+@keyframes dream-atmosphere-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes dream-mote { to { transform: translate3d(8px, -16px, 0); opacity: .25; } }
