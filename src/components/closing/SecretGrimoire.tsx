@@ -1,6 +1,6 @@
 import { X } from 'lucide-react'
 import { useReducedMotion } from 'motion/react'
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import openBook from './grimorio-aberto.png'
 import { DreamAlchemy } from './DreamAlchemy'
 import { MagicCreation } from './MagicCreation'
@@ -55,7 +55,8 @@ export function SecretGrimoire({ onClose }: { onClose: () => void }) {
         requestClose()
       }}>
       {dreamsOpen && <DreamAlchemy headingRef={dreamsHeading} />}
-      <div className="secret-stage" data-loaded={loaded} hidden={magicRevealed || dreamsOpen}
+      <div className="secret-stage" style={{ '--secret-book-art': `url("${openBook}")` } as CSSProperties}
+        data-loaded={loaded} hidden={magicRevealed || dreamsOpen}
         onAnimationEnd={(event) => {
           if (event.target === event.currentTarget && event.animationName === 'secret-retreat') dialog.current?.close()
         }}>
@@ -66,7 +67,7 @@ export function SecretGrimoire({ onClose }: { onClose: () => void }) {
           <>
             <button type="button" className="secret-dreams" disabled={closing}
               onClick={() => setDreamsOpen(true)}>
-              A Alquimia dos Sonhos
+              A ALQUIMIA DOS SONHOS
             </button>
             <button ref={reveal} type="button" className="secret-reveal-magic"
               disabled={closing} onClick={() => setMagicRevealed(true)}>
