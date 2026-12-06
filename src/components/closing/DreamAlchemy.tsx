@@ -14,7 +14,7 @@ const reveal = {
   visible: (index: number) => ({ opacity: 1, y: 0, transition: { delay: 0.72 + index * 0.16, duration: 0.45 } }),
 }
 
-export function DreamAlchemy({ headingRef }: { headingRef: Ref<HTMLHeadingElement> }) {
+export function DreamAlchemy({ headingRef, onBack }: { headingRef: Ref<HTMLHeadingElement>; onBack: () => void }) {
   const reducedMotion = useReducedMotion()
 
   return (
@@ -49,9 +49,9 @@ export function DreamAlchemy({ headingRef }: { headingRef: Ref<HTMLHeadingElemen
           <motion.p className="dream-alchemy__ending" variants={reveal} custom={5}>
             ✦ A verdadeira magia é a transformação. ✦
           </motion.p>
-          <a className="dream-alchemy__continue" href="#/futuro">
-            <ArrowLeft size={18} aria-hidden="true" /> Voltar ao último capítulo
-          </a>
+          <button type="button" className="dream-alchemy__continue" onClick={onBack}>
+            <ArrowLeft size={18} aria-hidden="true" /> Voltar ao grimório
+          </button>
         </motion.div>
       </motion.article>
     </section>

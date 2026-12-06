@@ -105,7 +105,7 @@
   background: #3e2340;
   color: #ffe9b8;
   font: 700 .9rem/1.25 var(--display);
-  text-decoration: none;
+  cursor: pointer;
   transition: background-color .2s ease, box-shadow .2s ease;
 }
 
