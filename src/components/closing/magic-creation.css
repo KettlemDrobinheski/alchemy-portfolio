@@ -10,6 +10,7 @@
 }
 
 .magic-creation-book {
+  position: relative;
   flex: 0 0 auto;
   width: min(100%, 64rem);
   margin: auto;
@@ -27,9 +28,13 @@
   text-align: center;
 }
 
-.magic-creation-story > svg {
-  display: block;
+.magic-creation-symbol {
+  width: fit-content;
   margin: 0 auto .65rem;
+}
+
+.magic-creation-symbol > svg {
+  display: block;
   color: #762395;
 }
 
@@ -64,3 +69,36 @@
 }
 
 .magic-creation-back:is(:hover, :focus-visible) { box-shadow: 0 0 .65rem #b74de2; }
+.magic-creation-back:focus-visible { opacity: 1 !important; }
+
+.magic-creation-sparks {
+  position: absolute;
+  inset: 0 0 auto;
+  height: min(55vh, 100%);
+  overflow: clip;
+  pointer-events: none;
+}
+
+.magic-creation-sparks > span {
+  position: absolute;
+  width: 3px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  color: #9c49c7;
+  background: currentColor;
+  box-shadow: 0 0 6px currentColor;
+}
+
+.magic-creation-sparks > span:nth-child(odd) { color: #eeb852; }
+
+@media (prefers-reduced-motion: reduce) {
+  .magic-creation-sparks { display: none; }
+
+  .magic-creation-book,
+  .magic-creation-symbol,
+  .magic-creation-story :is(h2, p, button) {
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+  }
+}

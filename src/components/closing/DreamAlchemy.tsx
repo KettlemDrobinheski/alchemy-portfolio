@@ -1,4 +1,4 @@
-import { ArrowRight } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import { motion, useReducedMotion } from 'motion/react'
 import type { Ref } from 'react'
 import './dream-alchemy.css'
@@ -49,8 +49,8 @@ export function DreamAlchemy({ headingRef }: { headingRef: Ref<HTMLHeadingElemen
           <motion.p className="dream-alchemy__ending" variants={reveal} custom={5}>
             ✦ A verdadeira magia é a transformação. ✦
           </motion.p>
-          <a className="dream-alchemy__continue" href="#/floresta-encantada">
-            Continuar jornada <ArrowRight size={18} aria-hidden="true" />
+          <a className="dream-alchemy__continue" href="#/futuro">
+            <ArrowLeft size={18} aria-hidden="true" /> Voltar ao último capítulo
           </a>
         </motion.div>
       </motion.article>
