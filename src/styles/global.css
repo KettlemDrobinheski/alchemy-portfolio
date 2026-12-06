@@ -616,6 +616,16 @@ h2 { font-family: var(--serif); font-weight: 700; }
 }
 .projects-page-back:hover,
 .projects-page-back:focus-visible { background: #301541; }
+
+.closing-chapter { position: relative; }
+.closing-chapter-home {
+  position: absolute;
+  inset: .75rem 0 auto;
+  z-index: 1;
+  pointer-events: none;
+}
+.closing-chapter-home > a { pointer-events: auto; }
+
 .projects-page-heading { margin-bottom: clamp(1rem, 3vw, 2.25rem); text-align: center; }
 .projects-page-heading h1 {
   color: var(--gold);

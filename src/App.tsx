@@ -9,6 +9,7 @@ import { CursorStars } from './components/CursorStars'
 import { MysticMusicPlayer } from './components/MysticMusicPlayer'
 import { PortalEntrance } from './components/PortalEntrance'
 import { HeroBackdrop } from './components/HeroBackdrop'
+import { HomeLink } from './components/HomeLink'
 import { ProjectsPage } from './components/ProjectsPage'
 import { AboutPage } from './components/AboutPage'
 import { SkillsSection } from './components/SkillsSection'
@@ -145,7 +146,14 @@ function App() {
           : environment === 'futuro' ? <FuturePage />
           : environment === 'contato' ? <ContactPage />
           : environment === 'ultimo-capitulo' ? (
-            <Suspense fallback={<p className="shell" role="status">Abrindo o último capítulo…</p>}><CreationBook /></Suspense>
+            <Suspense fallback={<p className="shell" role="status">Abrindo o último capítulo…</p>}>
+              <div className="closing-chapter">
+                <div className="shell closing-chapter-home">
+                  <HomeLink label="Voltar à página inicial" />
+                </div>
+                <CreationBook />
+              </div>
+            </Suspense>
           ) : environment === 'floresta-encantada' ? (
             <Suspense fallback={<p className="shell" role="status">Abrindo a floresta encantada…</p>}>
               <ForestArrival onReturnToEntrance={reopenEntrance} />
