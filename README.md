@@ -1,89 +1,126 @@
-# 🔮 ALCHEMY | Portfólio de Desenvolvedora
 
-### Transformando ideias em soluções digitais, unindo tecnologia, criatividade e propósito.
+<div align="center">
 
-Bem-vindo(a) ao **ALCHEMY**, meu portfólio pessoal de desenvolvimento de software.
+# 🔮 ALCHEMY
 
-Este projeto foi criado para apresentar minha trajetória, minhas habilidades e meus projetos por meio de uma experiência interativa inspirada no universo da alquimia, dos grimórios e das bibliotecas medievais.
+### Onde a tecnologia encontra a imaginação.
 
-A proposta é combinar desenvolvimento web moderno, animações e criatividade, sem deixar de lado a acessibilidade e a experiência do usuário.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
----
+*✦ A verdadeira magia é a transformação. ✦*
 
-## 👩‍💻 Sobre mim
+[🌐 Explorar o portfólio](https://alchemy-kettlem.vercel.app/)
 
-Olá! Sou **Kettlem Drobinheski**, estudante de Análise e Desenvolvimento de Sistemas.
-
-Sou apaixonada por tecnologia, inovação e resolução de problemas. Gosto de aprender novas ferramentas, explorar possibilidades e transformar conhecimentos em projetos práticos.
-
-Minha experiência profissional na indústria também contribuiu para desenvolver habilidades como responsabilidade, atenção aos detalhes, organização e trabalho em equipe.
-
-Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de software e construindo projetos pessoais para colocar o aprendizado em prática.
+</div>
 
 ---
 
-## ✨ Funcionalidades
+## 📖 Sobre o projeto
 
-- Interface inspirada em bibliotecas medievais e alquimia.
-- Navegação entre ambientes do portfólio.
-- Animações e transições com Motion.
-- Efeitos mágicos e interações com o cursor.
-- Cenários com profundidade e parallax.
-- Apresentação interativa dos projetos.
-- Seção Sobre Mim com grimório encantado.
-- Protótipo de livro tridimensional com abertura animada.
-- Layout adaptável a diferentes tamanhos de tela.
+O ALCHEMY é meu portfólio interativo de desenvolvimento de software, criado para apresentar minha trajetória, habilidades, projetos e objetivos profissionais.
 
-### 📖 Grimório 3D
+Inspirado na minha admiração pelo universo medieval, místico e fantástico, o projeto transforma a experiência de navegar por um portfólio tradicional em uma jornada imersiva.
 
-Uma das experiências em desenvolvimento no ALCHEMY é um grimório medieval interativo.
-
-A proposta inclui uma chave mágica para desbloquear o livro, animação tridimensional da capa, páginas de pergaminho e capítulos que apresentam minha história.
-
-O protótipo inicial utiliza **Three.js e React Three Fiber** para explorar geometria, câmera, iluminação e movimento tridimensional.
-
-Os recursos mais avançados ainda estão em desenvolvimento.
+Cada capítulo representa uma etapa da minha evolução como desenvolvedora, unindo programação, criatividade, identidade visual e narrativa.
 
 ---
 
-## 🛠️ Tecnologias
+## ✨ A experiência ALCHEMY
 
-| Tecnologia | Utilização |
+O visitante é convidado a atravessar um portal mágico e explorar um universo composto por bibliotecas, grimórios, pergaminhos, símbolos alquímicos e ambientes encantados.
+
+A experiência foi construída para apresentar minhas competências técnicas de maneira criativa, interativa e personalizada.
+
+### Principais funcionalidades
+
+- Portal de entrada interativo.
+- Navegação organizada por capítulos.
+- Apresentação da trajetória profissional.
+- Exibição das habilidades técnicas.
+- Galeria de projetos desenvolvidos.
+- Grimórios e pergaminhos interativos.
+- Animações de revelação mágica.
+- Transições cinematográficas.
+- Player de música ambiente.
+- Controle de reprodução sonora.
+- Visualização e download do currículo.
+- Interface responsiva.
+- Navegação por fragmentos da URL (hash).
+- Experiência de encerramento em uma floresta encantada.
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+| Tecnologia | Aplicação |
 |---|---|
-| React | Construção da interface |
-| TypeScript | Desenvolvimento com tipagem |
+| React | Construção de interfaces e componentes |
+| TypeScript | Tipagem e organização do código |
+| JavaScript | Lógica e interatividade |
 | Vite | Ambiente de desenvolvimento e build |
-| CSS | Estilização e responsividade |
-| Motion | Animações e transições |
-| Three.js | Renderização de objetos 3D |
-| React Three Fiber | Integração de cenas 3D com React |
-| Lucide React | Ícones da interface |
+| CSS3 | Estilização e responsividade |
+| HTML5 | Estrutura semântica |
+| SVG | Símbolos e elementos gráficos |
+| Framer Motion | Animações e transições |
+| Lucide React | Ícones |
+| Git | Controle de versão |
+| GitHub | Gerenciamento do código-fonte |
+| GitHub Actions | Automação de build e deploy |
+| GitHub Pages | Hospedagem |
+| Vercel | Hospedagem e implantação contínua |
+
+### Tecnologias exploradas em protótipos
+
+- Three.js
+- React Three Fiber
+- Geometria tridimensional
+- Iluminação e profundidade
+- Animações em ambientes 3D
 
 ---
 
-## 🚀 Projetos apresentados
+## 🎨 Identidade visual
 
-### 🏗️ GessoLider
+A identidade visual foi inspirada em elementos da fantasia medieval e da alquimia.
 
-Aplicação voltada à elaboração e ao gerenciamento de orçamentos de serviços de construção a seco, com cálculos, histórico e geração de documentos para clientes.
+| Cor | Representação |
+|---|---|
+| Violeta | Mistério, criatividade e transformação |
+| Dourado | Conhecimento, descoberta e evolução |
+| Preto | Profundidade e atmosfera |
+| Pergaminho | História, tradição e aprendizado |
 
-**Tecnologias:** React Native, Expo e TypeScript.
-
-### 🏭 LupoCalibra
-
-Protótipo de ferramenta digital inspirado em situações do ambiente industrial, desenvolvido para explorar soluções de apoio à identificação de peças fora dos critérios de calibração.
-
-**Tecnologias:** Next.js e TypeScript.
-
-### 👥 User Management
-
-Projeto de gerenciamento de usuários, desenvolvido para praticar interfaces, validação de dados, integração entre frontend e backend e persistência de informações.
-
-**Tecnologias:** React, Node.js, Express e PostgreSQL.
+Cada elemento visual foi pensado para transmitir uma atmosfera de descoberta, conhecimento e evolução.
 
 ---
 
-## 💻 Como executar o projeto
+## 🧠 Conhecimentos aplicados
+
+Durante o desenvolvimento deste projeto, pratiquei conceitos relacionados a:
+
+- Arquitetura baseada em componentes.
+- Reutilização de código.
+- Gerenciamento de estados.
+- Organização de arquivos e responsabilidades.
+- Navegação entre páginas.
+- Design responsivo.
+- Experiência do usuário (UX).
+- Interfaces interativas (UI).
+- Animações e transições.
+- Manipulação de elementos SVG.
+- Debugging e resolução de problemas.
+- Testes de funcionamento.
+- Gerenciamento de recursos estáticos.
+- Versionamento de código.
+- Build e implantação de aplicações web.
+
+---
+
+## 🚀 Executando o projeto localmente
 
 ### Pré-requisitos
 
@@ -91,72 +128,102 @@ Projeto de gerenciamento de usuários, desenvolvido para praticar interfaces, va
 - npm
 - Git
 
-### 1. Clone o repositório
+### Clonar o repositório
 
 ```bash
 git clone https://github.com/KettlemDrobinheski/alchemy-portfolio.git
 ```
 
-### 2. Entre na pasta
+### Acessar o diretório
 
 ```bash
 cd alchemy-portfolio
 ```
 
-### 3. Instale as dependências
+### Instalar as dependências
 
 ```bash
 npm install
 ```
 
-### 4. Inicie o servidor
+### Iniciar o servidor de desenvolvimento
 
 ```bash
 npm run dev
 ```
 
-Abra o endereço local exibido no terminal.
+### Gerar o build de produção
 
-### Protótipo do grimório
-
-Com o servidor iniciado, acesse:
-
-```text
-http://localhost:5173/grimoire-prototype.html
+```bash
+npm run build
 ```
 
-A porta poderá variar conforme o ambiente.
+### Visualizar o build localmente
+
+```bash
+npm run preview
+```
 
 ---
 
-## 🎯 Objetivos do projeto
+## 🌐 Deploy
 
-O ALCHEMY também é um ambiente de aprendizado, no qual busco:
+O projeto foi preparado para funcionar em diferentes ambientes de hospedagem.
 
-- Aprimorar meus conhecimentos em React e TypeScript.
-- Explorar animações e experiências tridimensionais.
-- Desenvolver interfaces criativas e acessíveis.
-- Praticar organização e manutenção de código.
-- Evoluir minhas habilidades em desenvolvimento de software.
+### Vercel
 
----
+https://alchemy-kettlem.vercel.app/
 
-## 📌 Status
+### GitHub Pages
 
-**Em desenvolvimento.**
+https://kettlemdrobinheski.github.io/alchemy-portfolio/
 
-Novas funcionalidades, melhorias visuais e otimizações estão sendo adicionadas progressivamente.
+A configuração do Vite utiliza caminhos de arquivos específicos para cada ambiente, preservando a compatibilidade entre as plataformas.
 
 ---
 
-## 📫 Contato
+## 🎯 Objetivo profissional
 
-**GitHub:** [KettlemDrobinheski](https://github.com/KettlemDrobinheski)
+Como estudante de Análise e Desenvolvimento de Sistemas, busco evoluir continuamente na área de desenvolvimento de software, ampliando meus conhecimentos em front-end, back-end, banco de dados, testes e arquitetura de sistemas.
+
+O ALCHEMY representa uma etapa importante dessa trajetória e demonstra minha capacidade de transformar ideias em experiências digitais funcionais.
+
+Estou em busca de oportunidades profissionais na área de tecnologia, onde possa aplicar meus conhecimentos, enfrentar novos desafios e continuar aprendendo.
 
 ---
 
-### ✨ ALCHEMY
+## 👩‍💻 Desenvolvedora
 
-*Onde a criatividade encontra a tecnologia.*
+**Kettlem Drobinheski**
 
-Desenvolvido por **Kettlem Drobinheski**.
+Estudante de Análise e Desenvolvimento de Sistemas.
+
+- Desenvolvimento Front-end
+- Desenvolvimento de Software
+- React e TypeScript
+- Integração de APIs
+- Testes de Software
+- Aprendizagem contínua
+
+[GitHub](https://github.com/KettlemDrobinheski) |
+[Portfólio](https://alchemy-kettlem.vercel.app/)
+
+---
+
+## 🔮 Considerações finais
+
+O ALCHEMY não representa apenas um projeto de desenvolvimento web.
+
+Representa minha curiosidade, criatividade, dedicação e vontade de evoluir profissionalmente.
+
+Cada linha de código, cada desafio enfrentado e cada problema solucionado fazem parte da construção da desenvolvedora que estou me tornando.
+
+<div align="center">
+
+### ✦ A verdadeira magia é a transformação. ✦
+
+**ALCHEMY © 2026 — Kettlem Drobinheski**
+
+Desenvolvido com tecnologia, criatividade e imaginação.
+
+</div>
