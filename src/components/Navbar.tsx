@@ -118,7 +118,6 @@ export function Navbar({ environment, musicPlayer }: { musicPlayer: ReactNode; e
             <span />
           </span>
         </button>
-        <p className="header-copyright">© {new Date().getFullYear()} Kettlem Drobinheski</p>
         <nav ref={navigation} id="navigation" className="navigation" hidden={!open} aria-label="Principal">
           {links.map(({ id, label, icon: Icon }) => (
             <a key={id} href={id === 'inicio' ? '#inicio' : '#/' + id}
