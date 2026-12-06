@@ -30,9 +30,12 @@ function grimoireRedirect(base: string): import('vite').Connect.NextHandleFuncti
   }
 }
 
+const isVercel = process.env.VERCEL === '1'
+const isGitHubPages = process.env.GITHUB_PAGES === '1'
+
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/alchemy-portfolio/',
+  base: !isVercel && isGitHubPages ? '/alchemy-portfolio/' : '/',
   plugins: [react(), grimoireDirectoryRedirect()],
   build: {
     rolldownOptions: {
