@@ -1,7 +1,7 @@
-import { ArrowLeft } from 'lucide-react'
+import { ArrowLeft, Workflow } from 'lucide-react'
 import { motion, useReducedMotion, type Variants } from 'motion/react'
 import { useState, type Ref } from 'react'
-import { AlchemyMark } from '../AlchemyMark'
+
 import './magic-creation.css'
 
 const scrollReveal: Variants = {
@@ -95,15 +95,15 @@ export function MagicCreation({ headingRef, onBack }: { headingRef: Ref<HTMLHead
         )}
         <motion.div className="magic-creation-story" variants={storyReveal}>
           <motion.div className="magic-creation-symbol" variants={symbolReveal}>
-            <AlchemyMark size={44} />
+            <Workflow size={44} />
           </motion.div>
-          <motion.h2 variants={titleReveal} id="magic-creation-title" tabIndex={-1} ref={headingRef}>Como o Alchemy foi criado</motion.h2>
-          <motion.p variants={inkReveal}>O Alchemy nasceu da minha vontade de transformar minha jornada de aprendizado como desenvolvedora em algo além de um portfólio tradicional. Queria criar uma experiência que pudesse ser explorada como uma história, capítulo por capítulo, unindo tecnologia, criatividade e identidade pessoal.</motion.p>
+          <motion.h2 variants={titleReveal} id="magic-creation-title" tabIndex={-1} ref={headingRef}>Como o Portifólio foi criado</motion.h2>
+          <motion.p variants={inkReveal}>Esse Portifólio nasceu da minha vontade de transformar minha jornada de aprendizado como desenvolvedora em algo além de um portfólio tradicional. Queria criar uma experiência que pudesse ser explorada como uma história, capítulo por capítulo, unindo tecnologia, criatividade e identidade pessoal.</motion.p>
           <motion.p variants={inkReveal}>Minha admiração pelo universo medieval, místico e simbólico foi a principal inspiração para a identidade visual do projeto. Os grimórios, pergaminhos, portais e detalhes em violeta e dourado foram escolhidos para representar meu gosto pessoal e transformar a navegação em uma experiência imersiva.</motion.p>
           <motion.p variants={inkReveal}>O projeto foi desenvolvido utilizando React, TypeScript, Vite e CSS, com uma arquitetura baseada em componentes reutilizáveis. A navegação entre os capítulos utiliza fragmentos da URL (hash), permitindo acessar seções específicas e preservar o histórico do navegador.</motion.p>
           <motion.p variants={inkReveal}>Utilizei SVG e Motion (Framer Motion) para desenvolver elementos gráficos, animações e transições. Em protótipos separados, explorei Three.js e React Three Fiber, estudando conceitos de geometria, iluminação, profundidade e movimento tridimensional.</motion.p>
           <motion.p variants={inkReveal}>Cada etapa do desenvolvimento representou uma oportunidade de aprendizado, envolvendo planejamento, implementação, testes, correção de erros, responsividade, versionamento com Git e publicação pelo GitHub Pages.</motion.p>
-          <motion.p variants={inkReveal}>O Alchemy representa a união entre tecnologia e imaginação. Mais do que apresentar minhas habilidades e projetos, ele conta a história da desenvolvedora que estou me tornando.</motion.p>
+          <motion.p variants={inkReveal}>O Portifólio representa a união entre tecnologia e imaginação. Mais do que apresentar minhas habilidades e projetos, ele conta a história da desenvolvedora que estou me tornando.</motion.p>
           <motion.button variants={buttonReveal} type="button" className="magic-creation-back" onClick={onBack}>
             <ArrowLeft size={17} aria-hidden="true" /> Voltar ao grimório
           </motion.button>

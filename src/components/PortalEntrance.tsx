@@ -48,7 +48,7 @@ export function PortalEntrance({ onEnter, onComplete }: {
       </div>
       <div className="portal-entrance__content">
         <p className="portal-entrance__eyebrow">PORTFÓLIO DE DESENVOLVIMENTO DE SOFTWARE</p>
-        <h1 id="portal-title">ALCHEMY</h1>
+        <h1 id="portal-title">Kettlem Drobinheski</h1>
         <p className="portal-entrance__subtitle">Bem-vindo ao meu universo digital</p>
         <p id="portal-description" className="portal-entrance__description">
           Explore meus projetos, habilidades e minha jornada na tecnologia, onde cada linha de código é parte de uma nova criação.

@@ -1,6 +1,5 @@
 ﻿import { BookOpen, CodeXml, Compass, House, Layers3, Mail, UserRound } from 'lucide-react'
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState, type MouseEvent } from 'react'
-import { AlchemyMark } from './components/AlchemyMark'
 import { Brand, Navbar } from './components/Navbar'
 import { Portrait } from './components/Portrait'
 import profilePhoto from './assets/perfil-alchemy-transparente.png'
@@ -167,13 +166,14 @@ function App() {
                 <Portrait src={profilePhoto} />
                 <div className="hero-copy">
                   <Reveal immediate>
-                    <div className="hero-emblem" aria-hidden="true"><AlchemyMark size={34} /></div>
+
                     <p className="hero-kicker">A ARTE DA CRIAÇÃO DIGITAL</p>
                     <h1 id="hero-title">Kettlem <span>Drobinheski</span></h1>
                     <p className="role">Desenvolvedora de Software</p>
-                    <p className="hero-stack">React <span aria-hidden="true">•</span> TypeScript <span aria-hidden="true">•</span> Node.js <span aria-hidden="true">•</span> Next.js</p>
+                   <p className="hero-stack">JavaScript <span aria-hidden="true">•</span> React <span aria-hidden="true">•</span> TypeScript</p>
+                   <p className="hero-stack">Node.js <span aria-hidden="true">•</span> SQL <span aria-hidden="true">•</span> APIs REST</p>
                     <p className="hero-description">Transformo ideias em soluções digitais, unindo tecnologia, criatividade e propósito.</p>
-                  </Reveal>
+                </Reveal>
                 </div>
               </div>
             </section>

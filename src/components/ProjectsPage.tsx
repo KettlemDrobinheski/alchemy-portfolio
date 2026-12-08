@@ -5,7 +5,7 @@ import gessoLiderArt from '../assets/projects/gessolider.png'
 import lupoCalibraArt from '../assets/projects/lupocalibra.png'
 import userManagementArt from '../assets/projects/user-management.png'
 import { projectDetails, type ProjectDetails } from '../data/projectDetails'
-import { AlchemyMark } from './AlchemyMark'
+import { FolderCode } from 'lucide-react'
 import { ProjectCard } from './ProjectCard'
 import { ProjectDetailsDialog } from './ProjectDetailsDialog'
 import { Reveal } from './Section'
@@ -46,7 +46,7 @@ export function ProjectsPage() {
         <HomeLink />
         <Reveal immediate>
           <header className="projects-page-heading">
-            <div className="projects-page-ornament" aria-hidden="true"><AlchemyMark size={36} /></div>
+            <div className="projects-page-ornament" aria-hidden="true"><FolderCode size={36} /></div>
             <h1 id="projects-title">Meus Projetos</h1>
             <p>Aplicações reais que unem propósito, tecnologia e solução.</p>
           </header>

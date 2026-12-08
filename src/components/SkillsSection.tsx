@@ -1,7 +1,7 @@
 ﻿import { HomeLink } from './HomeLink'
-import { Atom, BookOpen, CodeXml, Database, FlaskConical, Layers3, Monitor, Server, UsersRound, Wrench } from 'lucide-react'
+import { Atom, BookOpen, CodeXml, Database, FlaskConical, Layers3, Monitor, Network, Server, Terminal, UsersRound, Wrench } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
-import { AlchemyMark } from './AlchemyMark'
+
 import './SkillsSection.css'
 
 type Skill = {
@@ -66,7 +66,7 @@ export function SkillsSection() {
       <article className="skills-book">
         <div className="skills-leaf skills-intro" role="region" aria-label="Introdução e filosofia de aprendizado" tabIndex={0}>
           <header>
-            <AlchemyMark size={64} />
+           <Network size={64} strokeWidth={1.8} />
             <h1 id="habilidades-title"><span>Capítulo III</span>Os Conhecimentos</h1>
             <div className="skills-flourish" aria-hidden="true">✦</div>
             <p className="skills-quote"><em>“Cada linha de código é um novo conhecimento adquirido. Cada projeto, uma oportunidade de transformar ideias em realidade.”</em></p>
@@ -77,9 +77,9 @@ export function SkillsSection() {
             <p>Gosto de aprender colocando a mão na massa, experimentando soluções, enfrentando desafios e entendendo como cada tecnologia contribui para o desenvolvimento de aplicações.</p>
           </div>
           <div className="skills-illustration" aria-hidden="true">
-            <BookOpen />
+            <Terminal />
             <span><CodeXml /></span>
-            <AlchemyMark size={70} />
+            <Network size={70} />
           </div>
           <div className="skills-philosophy">
             <h2>✦ Minha Filosofia de Aprendizado</h2>

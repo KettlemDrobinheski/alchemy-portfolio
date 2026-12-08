@@ -1,6 +1,5 @@
 ﻿import { CodeXml, House, Layers3, Mail, UserRound } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { AlchemyMark } from './AlchemyMark'
 import { ResumeScroll } from './ResumeScroll'
 
 const links = [
@@ -14,8 +13,7 @@ const links = [
 export function Brand({ compact = false }: { compact?: boolean }) {
   return (
     <a className="brand" href="#inicio">
-      <AlchemyMark size={compact ? 28 : 51} />
-      <span>ALCHEMY{!compact && <small>Portfólio de Desenvolvimento</small>}</span>
+      <span>{compact ? 'Kettlem' : 'Kettlem Drobinheski'}</span>
     </a>
   )
 }
