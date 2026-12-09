@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🔮 ALCHEMY
+# 🔮 PORTIFÓLIO
 
 ### Onde a tecnologia encontra a imaginação.
 
@@ -21,7 +21,7 @@
 
 ## 📖 Sobre o projeto
 
-O ALCHEMY é meu portfólio interativo de desenvolvimento de software, criado para apresentar minha trajetória, habilidades, projetos e objetivos profissionais.
+O meu portfólio interativo de desenvolvimento de software, criado para apresentar minha trajetória, habilidades, projetos e objetivos profissionais.
 
 Inspirado na minha admiração pelo universo medieval, místico e fantástico, o projeto transforma a experiência de navegar por um portfólio tradicional em uma jornada imersiva.
 
@@ -29,7 +29,7 @@ Cada capítulo representa uma etapa da minha evolução como desenvolvedora, uni
 
 ---
 
-## ✨ A experiência ALCHEMY
+## ✨ A experiência que tive
 
 O visitante é convidado a atravessar um portal mágico e explorar um universo composto por bibliotecas, grimórios, pergaminhos, símbolos alquímicos e ambientes encantados.
 
@@ -186,7 +186,7 @@ A configuração do Vite utiliza caminhos de arquivos específicos para cada amb
 
 Como estudante de Análise e Desenvolvimento de Sistemas, busco evoluir continuamente na área de desenvolvimento de software, ampliando meus conhecimentos em front-end, back-end, banco de dados, testes e arquitetura de sistemas.
 
-O ALCHEMY representa uma etapa importante dessa trajetória e demonstra minha capacidade de transformar ideias em experiências digitais funcionais.
+O portifólio representa uma etapa importante dessa trajetória e demonstra minha capacidade de transformar ideias em experiências digitais funcionais.
 
 Estou em busca de oportunidades profissionais na área de tecnologia, onde possa aplicar meus conhecimentos, enfrentar novos desafios e continuar aprendendo.
 
@@ -211,8 +211,7 @@ Estudante de Análise e Desenvolvimento de Sistemas.
 ---
 
 ## 🔮 Considerações finais
-
-O ALCHEMY não representa apenas um projeto de desenvolvimento web.
+Esse portifólio não representa apenas um projeto de desenvolvimento web.
 
 Representa minha curiosidade, criatividade, dedicação e vontade de evoluir profissionalmente.
 
@@ -222,7 +221,7 @@ Cada linha de código, cada desafio enfrentado e cada problema solucionado fazem
 
 ### ✦ A verdadeira magia é a transformação. ✦
 
-**ALCHEMY © 2026 — Kettlem Drobinheski**
+© 2026 — Kettlem Drobinheski**
 
 Desenvolvido com tecnologia, criatividade e imaginação.
 
