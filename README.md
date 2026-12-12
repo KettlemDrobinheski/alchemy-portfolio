@@ -13,7 +13,7 @@
 
 *✦ A verdadeira magia é a transformação. ✦*
 
-[🌐 Explorar o portfólio](https://alchemy-kettlem.vercel.app/)
+[🌐 Explorar o portfólio](https://kettlem-portfolio.vercel.app/)
 
 </div>
 
@@ -172,7 +172,7 @@ O projeto foi preparado para funcionar em diferentes ambientes de hospedagem.
 
 ### Vercel
 
-https://alchemy-kettlem.vercel.app/
+https://kettlem-portfolio.vercel.app/
 
 ### GitHub Pages
 
@@ -206,7 +206,7 @@ Estudante de Análise e Desenvolvimento de Sistemas.
 - Aprendizagem contínua
 
 [GitHub](https://github.com/KettlemDrobinheski) |
-[Portfólio](https://alchemy-kettlem.vercel.app/)
+[Portfólio](https://kettlem-portfolio.vercel.app/)
 
 ---
 
